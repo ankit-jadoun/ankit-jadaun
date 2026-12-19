@@ -1,101 +1,44 @@
-<!-- ===== HEADER ===== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=200&section=header&text=Ankit%20Jadaun&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20MERN&descAlignY=55&descSize=18" />
-
-<!-- ===== TYPING ===== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;MERN+%7C+TypeScript+%7C+PostgreSQL;Currently+building+a+SaaS+product;Learning+Next.js+these+days" />
-</p>
-
-<!-- ===== SOCIALS ===== -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/ankit-jadaun-412185370"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>&nbsp;
-  <a href="https://github.com/tbhanu448"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=tbhanu448&style=flat-square&color=7AA2F7&label=PROFILE+VIEWS" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=3" />
-
-<br />
-
-<!-- ===== ABOUT ===== -->
-<img align="right" width="370" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
-
-### `about.me`
-
-```ts
-const ankit = {
-  role:     "Full Stack Developer",
-  stack:    ["MongoDB", "Express", "React", "Node.js"],
-  typed:    "TypeScript over JavaScript, always",
-  building: "A SaaS product, solo — idea to deploy",
-  learning: "Next.js (App Router, SSR, Server Actions)",
-  openTo:   ["Collaboration", "Freelance", "Internships"],
-};
-```
-
-- 🔨 Currently building a **SaaS product** end to end — auth, dashboard, payments, deploy
-- 🌱 Learning **Next.js** — App Router, server components, rendering strategies
-- 💬 Ask me about **React, Node.js, MongoDB, PostgreSQL, Docker**
-- 🎯 Goal — clean architecture, readable code, production-grade apps
-- ⚡ Fun fact: `git commit -m "final"` kabhi final nahi hota — hamesha ek `final-v2` aata hai
-
-<br clear="right" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=3" />
-
-<!-- ===== TECH STACK (collapsible) ===== -->
-### `tech.stack`
-
-<details open>
-<summary><b>🎨 &nbsp;Frontend</b></summary>
-<br />
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css&theme=dark" />
-</p>
-</details>
-
-<details>
-<summary><b>⚙️ &nbsp;Backend</b></summary>
-<br />
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
-</p>
-</details>
-
-<details>
-<summary><b>🗄️ &nbsp;Databases</b></summary>
-<br />
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" />
-</p>
-</details>
-
-<details>
-<summary><b>🛠️ &nbsp;Tools & DevOps</b></summary>
-<br />
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,figma&theme=dark" />
-</p>
-</details>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=3" />
-
-<!-- ===== STATS ===== -->
-### `github.stats`
+<h1 align="center">Hi, I'm Ankit Jadoun 👋</h1>
+<p align="center"><b>Full Stack Developer | MERN Stack</b></p>
 
 <p align="center">
-  <img width="49%" src="https://readme-stats.itsvg.in?username=tbhanu448&show_icons=true&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&icon_color=BB9AF7&text_color=c9d1d9&include_all_commits=true" />
-  <img width="41%" src="https://readme-stats.itsvg.in/api/top-langs/?username=tbhanu448&layout=compact&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&text_color=c9d1d9&langs_count=8" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
+## What I build
+I build full-stack web apps end to end: React and Next.js frontends, Node and Express APIs, MongoDB data models, with authentication and real-world flows like bookings, marketplaces and workforce tools.
+
+## Featured projects
+- **[CarRental](https://github.com/ankit-jadoun/CarRental)**: Full stack car rental application
+- **[DevConnect](https://github.com/ankit-jadoun/DevConnect)**: Developer networking platform (MERN) with auth, profiles, connection requests and feeds
+- **[morrow-market](https://github.com/ankit-jadoun/morrow-market)**: Multi-vendor e-commerce marketplace (React, Node.js)
+- **[workforce-management-platform](https://github.com/ankit-jadoun/workforce-management-platform)**: Next.js, Express, TypeScript, MongoDB
+
+## GitHub stats
 <p align="center">
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=tbhanu448&bg_color=1A1B27&color=7AA2F7&line=BB9AF7&point=ffffff&area=true&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ankit-jadoun&show_icons=true&hide_border=true&border_radius=18&bg_color=30,0f0c29,302b63,24243e&title_color=00f5d4&icon_color=f15bb5&text_color=ffffff&ring_color=00f5d4&include_all_commits=true" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=ankit-jadoun&hide_border=true&border_radius=18&background=0f0c29&ring=00f5d4&fire=f15bb5&currStreakLabel=00f5d4&currStreakNum=ffffff&sideLabels=cfc9ff&sideNums=ffffff&dates=9198a1" />
 </p>
-
-<!-- ===== SNAKE ===== -->
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/tbhanu448/tbhanu448/output/snake.svg" alt="contribution snake" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit-jadoun&layout=compact&hide_border=true&border_radius=18&bg_color=30,0f0c29,302b63,24243e&title_color=00f5d4&text_color=ffffff&langs_count=6" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankit-jadoun&bg_color=0d1117&color=00f5d4&line=f15bb5&point_color=ffffff&area=true&area_color=00f5d4&hide_border=true&radius=18" />
 </p>
 
-<!-- ===== FOOTER ===== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,100:7AA2F7&height=150&section=footer&text=Let's%20build%20something&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=70" />
+## Contribution snake
+<p align="center">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ankit-jadoun/ankit-jadoun/output/github-snake-dark.svg" />
+</p>
+
+## Let's connect
+Open to full stack roles and freelance work.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-ID)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
